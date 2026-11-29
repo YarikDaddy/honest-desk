@@ -1,4 +1,4 @@
-# Honest Desk — Day 33 (2026-11-28)
+# Honest Desk — Day 33 (2026-11-29)
 
 Paper bank: **$87.14** (-91.29% from $1000). Fees 2% per side included.
 
@@ -7,11 +7,11 @@ Paper bank: **$87.14** (-91.29% from $1000). Fees 2% per side included.
 | Closed trades | 11 (0 W / 11 L, 0% win rate) |
 | Today | 0 closed, +0 $ |
 | Open positions | 0 |
-| Tokens scanned today | 132, passed all gates: 6 |
+| Tokens scanned today | 45, passed all gates: 1 |
 | Best | RTC  -32.12% |
 | Worst | MOTHADO -99.51% |
 
-**What killed tokens today:** capTooSmall 53, tooOld 50, notRising 10, sellers 4, tooYoung 2, lowVolume 2, noPrice 2, sellingNow 1, capTooBig 1, tooLate 1
+**What killed tokens today:** tooOld 21, capTooSmall 15, lowVolume 3, notRising 2, noPrice 2, sellers 1
 
 ## Open
 - none
