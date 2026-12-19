@@ -1395,18 +1395,42 @@
     "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
     "8DXqVUopcdviLvujTcpwEqkKzB43Arp6E1axzsEE5Btq",
     "8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump",
-    "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump"
+    "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
+    "2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump",
+    "zuWHy5rMbUpujK7nC5viAKAERYNuE2GUNA5xqNUpump",
+    "Bh153bF55f9jnd7bQmpteqypJY22jvcEMw8bWTsHpump",
+    "G6nkNVy5sXK1eLWdV2o59dKDnk58sFtRcbMRGmk5pump",
+    "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump",
+    "293PH4RTEskFVhvaBessrf66a4g4DkQ73eMtKVTapump",
+    "g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump",
+    "J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump",
+    "6zTURyeQWuepGKh3KcsPQgJT8AfSg2fNrwE1UAaipump",
+    "PSTN8kdNcwjPEk7Qz39k6wzmTffzwfQ3UYR8mhM96Fm",
+    "6aVcJscMcn9sPpqzSxJf52grcq9hd3bFtzsMzmUFpump",
+    "7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump",
+    "2rfK7xSbWkTox33i2DhepWPs5uMEBp5aFgVFirZupump",
+    "H6DhsqVVrLdN6bGn6JjaanMVkuQ4A4U8UQ9kqx8Ypump",
+    "2NaFbr8fErkjM52SaCWTf2H4F8vFW6hdrJmdj6Z71oZw",
+    "FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump",
+    "DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump",
+    "F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump",
+    "AsRDTtPK5UiY8y6rjFrGyoJnirLC4VHoDyyZTtbapump",
+    "JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump",
+    "8J1Y1HgeVf9sbF5jiAZW7GChjkH7WT5ak8oqzGMtpump",
+    "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+    "ACAwdaRDLuZReaXZAPaxW9byYJrW4aS1YaM3UJYypump"
    ],
-   "passed": 1,
+   "passed": 2,
    "opened": 0,
    "killedBy": {
-    "capTooSmall": 45,
-    "tooYoung": 5,
+    "capTooSmall": 63,
+    "tooYoung": 6,
     "lowVolume": 4,
-    "tooOld": 34,
+    "tooOld": 36,
     "sellers": 1,
     "noPrice": 3,
-    "notRising": 3
+    "notRising": 3,
+    "sellingNow": 1
    }
   }
  }
