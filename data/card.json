@@ -1,5 +1,5 @@
 {
-  "day": 56,
+  "day": 57,
   "date": "2026-12-22",
   "equity": 87.14,
   "start": 1000,
@@ -11,12 +11,12 @@
   "winRate": 0,
   "todayTrades": 0,
   "todayPnl": 0,
-  "scannedToday": 49,
+  "scannedToday": 79,
   "passedToday": 0,
   "open": 0,
   "topKill": {
-    "gate": "tooOld",
-    "n": 23
+    "gate": "capTooSmall",
+    "n": 41
   },
   "best": {
     "symbol": "RTC ",
