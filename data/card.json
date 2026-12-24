@@ -1,6 +1,6 @@
 {
   "day": 58,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "equity": 87.14,
   "start": 1000,
   "pnl": -912.86,
@@ -11,12 +11,12 @@
   "winRate": 0,
   "todayTrades": 0,
   "todayPnl": 0,
-  "scannedToday": 129,
-  "passedToday": 4,
+  "scannedToday": 47,
+  "passedToday": 0,
   "open": 0,
   "topKill": {
-    "gate": "capTooSmall",
-    "n": 52
+    "gate": "tooOld",
+    "n": 23
   },
   "best": {
     "symbol": "RTC ",
