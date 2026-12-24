@@ -7,11 +7,11 @@ Paper bank: **$87.14** (-91.29% from $1000). Fees 2% per side included.
 | Closed trades | 11 (0 W / 11 L, 0% win rate) |
 | Today | 0 closed, +0 $ |
 | Open positions | 0 |
-| Tokens scanned today | 77, passed all gates: 3 |
+| Tokens scanned today | 100, passed all gates: 5 |
 | Best | RTC  -32.12% |
 | Worst | MOTHADO -99.51% |
 
-**What killed tokens today:** capTooSmall 29, tooOld 28, lowVolume 5, noPrice 4, notRising 3, tooYoung 2, sellers 2, sellingNow 1
+**What killed tokens today:** capTooSmall 40, tooOld 35, lowVolume 6, noPrice 4, notRising 3, sellers 3, tooYoung 2, sellingNow 2
 
 ## Open
 - none
