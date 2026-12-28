@@ -11,12 +11,12 @@
   "winRate": 0,
   "todayTrades": 0,
   "todayPnl": 0,
-  "scannedToday": 68,
-  "passedToday": 2,
+  "scannedToday": 103,
+  "passedToday": 3,
   "open": 0,
   "topKill": {
     "gate": "capTooSmall",
-    "n": 33
+    "n": 52
   },
   "best": {
     "symbol": "RTC ",
