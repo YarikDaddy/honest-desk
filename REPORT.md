@@ -1,4 +1,4 @@
-# Honest Desk — Day 63 (2026-12-28)
+# Honest Desk — Day 63 (2026-12-29)
 
 Paper bank: **$87.14** (-91.29% from $1000). Fees 2% per side included.
 
@@ -7,11 +7,11 @@ Paper bank: **$87.14** (-91.29% from $1000). Fees 2% per side included.
 | Closed trades | 11 (0 W / 11 L, 0% win rate) |
 | Today | 0 closed, +0 $ |
 | Open positions | 0 |
-| Tokens scanned today | 103, passed all gates: 3 |
+| Tokens scanned today | 41, passed all gates: 1 |
 | Best | RTC  -32.12% |
 | Worst | MOTHADO -99.51% |
 
-**What killed tokens today:** capTooSmall 52, tooOld 30, tooYoung 6, lowVolume 5, notRising 3, sellers 1, tooLate 1, sellingNow 1, noPrice 1
+**What killed tokens today:** tooOld 22, capTooSmall 14, tooYoung 1, sellingNow 1, lowVolume 1, notRising 1
 
 ## Open
 - none
