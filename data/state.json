@@ -1996,15 +1996,43 @@
     "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH",
     "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump",
     "417uhF4Jzijpuj6AbXMbVk9he8JzDcS3LBY41sfgpump",
-    "6KyeVZzxeWdtkPSPisnvqbZva5VwmkfXihvweQdrXqyQ"
+    "6KyeVZzxeWdtkPSPisnvqbZva5VwmkfXihvweQdrXqyQ",
+    "DjyFgzjzJrAzj85BGVH8hvqGBgG9Eni8t1UypmAKpump",
+    "13RWuUNevhgAeyzvHJUhmiimQEvXHU76vJSZ8u23pump",
+    "GX7NRjvWVeaKqFdd57UggKdBad8qiSNtVqGnuh6rHrMk",
+    "9ywuBW6Fhcx3PUVdkuW2WiXc6o81VDHjWPNhaFFE86yE",
+    "7KX7czb6rWXVGo4kfe4eoPnmAWSkRiDSdFbm895Npump",
+    "7ZFj76f2F27G5YPDweCLsiFejW5f1Pyh9J56gjsEpump",
+    "4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump",
+    "EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH",
+    "EVEt75XK4erhocgK6jMEkc6kFz6tHKHmXYtJJ7PJeD9P",
+    "EbrppRGUmZ3v5jidrpUM6ZYadZ4XMUq8pXC7v9Uspump",
+    "8Thot6VR6JE6Yn5GwKQAvKur6Tq91yXSBKqExtgWpump",
+    "H6pRfWT57jpkKW8hmbWF4UF95ktYcmhbj11sr8r2pump",
+    "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump",
+    "Abs42cpJ4VQrqjsKc3Hzmhpr59MVu6Xv46F9HYLspump",
+    "7orVKPoKvmxwCGPkV1NBb9VSDMxvj28cZWaR4icspump",
+    "3gVGyoj5CPXcs5F2DSZD6qbeyyL2Watebt3DUDpao8YP",
+    "51BF5e6jNd2ymboqcQNMvsTp4M7StZsv5P6yagW1pump",
+    "BfVoZiCwjkJ3barHBZyKRq3LTsspasYjikrkc2qzpump",
+    "6dzifmeUSFCJjxPzNBVkXc7D1d1n5ZBq1SVFNPWRTneo",
+    "DizozxZc4U6Eoz8cmti3NwkvdFo2iECimFTQ93aGpump",
+    "AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump",
+    "CDivDmbjepPHBGEYqicrVRwszjPt7mKcHQoXyxnHpump",
+    "CoCzEGvjN4Qp8j7bT9evpm7ApHJnAQKURdnDzLCapump",
+    "DkmPSdAMACtJK4qY5oupgpsZqhgoPHjvUPD2bPbYpump",
+    "Bhhe58c9Vh3bs5qYghYqKjibMWMHqwNMjsJbpyzkpump",
+    "2a3h56nrvmazsszXV94mooazRw8kkcDpAuxwMFzSpump"
    ],
    "passed": 1,
    "opened": 0,
    "killedBy": {
-    "sellers": 2,
-    "capTooSmall": 26,
-    "tooOld": 20,
-    "noPrice": 2
+    "sellers": 5,
+    "capTooSmall": 44,
+    "tooOld": 23,
+    "noPrice": 2,
+    "tooYoung": 1,
+    "lowVolume": 1
    }
   }
  }
